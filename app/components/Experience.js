@@ -9,7 +9,7 @@ const experiences = [
     number: "01",
     role: "Frontend Developer",
     company: "Babtech School of Technology",
-    period: "2023 — 2026",
+    period: "2023 — 2025",
     type: "Practical & Onsite Experience",
     icon: BriefcaseBusiness,
     description:
@@ -20,7 +20,7 @@ const experiences = [
     number: "02",
     role: "Independent & Client Projects",
     company: "Website Development",
-    period: "2025 — Present",
+    period: "2024 — Present",
     type: "Independent Practice",
     icon: Laptop,
     description:
